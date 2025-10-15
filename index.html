@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Journey</title>
+    <link rel="stylesheet" href="output.css">
+</head>
+<body class="bg-[#F5F5F0]">
+    <!-- navbar -->
+    <header>
+        <nav id="navbar" class="flex no-underline bg-[#5D866C] p-4 justify-between fixed w-full rounded-b-lg shadow-lg z-10">
+            <a href="index.html" class="font-bold text-xl ml-5">My Journey</a>
+            <div class="md:flex space-x-4 mr-5 items-center">
+                <ul class="hidden md:flex space-x-4 ">
+                    <li>
+                        <a href="#tentang" class="py-1 px-1 mx-auto my-auto rounded-sm hover:bg-[#C2A68C] transition duration-300">tentang saya</a>
+                    </li>
+                    <li>
+                        <a href="#pengenalan" class="py-1 px-1 mx-auto my-auto rounded-sm hover:bg-[#C2A68C] transition duration-300">pengenalan</a>
+                    </li>
+                    <li>
+                        <a href="#tata-cara" class="py-1 px-1 mx-auto my-auto rounded-sm hover:bg-[#C2A68C] transition duration-300">tata cara</a>
+                    </li>
+                    <li>
+                        <a href="#kesan-pesan" class="py-1 px-1 mx-auto my-auto rounded-sm hover:bg-[#C2A68C] transition duration-300">kesan & pesan</a>
+                    </li>
+                </ul>
+                <button id="hamburger" class="md:hidden block">
+                    <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="h-6 w-6"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                    >
+                        <path
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="2"
+                            d="M4 6h16M4 12h16m-7 6h7"
+                        />
+                    </svg>
+                </button>
+                <div id="mobile-menu" class="hidden md:hidden">
+                    <ul class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                        <li>
+                            <a href="#tentang" class="block py-2 px-3 rounded-md hover:bg-slate-800">Tentang Saya</a>
+                        </li>
+                        <li>
+                            <a href="#pengenalan" class="block py-2 px-3 rounded-md hover:bg-slate-800">pengenalan</a>
+                        </li>
+                        <li>
+                            <a href="#tata-cara" class="block py-2 px-3 rounded-md hover:bg-slate-800">Tata Cara</a>
+                        </li>
+                        <li>
+                            <a href="#kesan-pesan" class="block py-2 px-3 rounded-md hover:bg-slate-800">Kesan dan Pesan</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- navbar end -->
+
+    <!-- welcome page -->
+    <div class="bg-[#E6D8C3]">
+        <div class="min-h-screen flex items-center justify-center">
+            <div class="text-center">
+                <h1 class="text-5xl font-bold mb-4 text-[#5D866C] text-shadow-2xs">Selamat Datang di My Journey</h1>
+                <p class="text-xl text-gray-700">Tempat saya berbagi pengalaman belajar pemrograman web</p>
+            </div>
+        </div>
+    </div>
+    <!-- welcome page end -->
+
+    <!-- about me -->
+    <div id="tentang" class="min-h-screen flex items-center justify-center">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12 text-[#5D866C]">Hi, Kenalin ini aku</h2>
+            <img src="fotoku.png" alt="foto profil" class="mx-auto my-5 w-48 h-48 rounded-sm border-4 border-[#5D866C]">
+            <div class="text-center min-w-screen-lg mx-auto my-5 text-[#5D866C]">    
+                <p class="text-lg leading-relaxed border-solid border-2 border-[#5D866C] p-6 rounded-lg shadow-lg bg-white">
+                    Halo! Nama aku Muhammad Farhan Prasetyo, seorang Mahasiswa yang memiliki minat besar dalam Teknologi. 
+                    Aku memiliki mimpi untuk menjadi seorang web developer. Dan aku juga tertarik untuk menjadi seorang
+                    programmer yang memiliki skill mumpuni dalam bidang teknologi.
+                </p>
+            </div>
+        </div>
+    </div>
+    <!-- about me end -->
+
+    <!-- pengenalan -->
+    <div id="pengenalan" class="min-h-screen py-20 bg-[#E6D8C3]">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">1. Mengenal Teknologi Web</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-gray-50 p-8 rounded-xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                    <h3 class="text-2xl font-semibold mb-3 text-orange-600">HTML</h3>
+                    <p class="text-gray-600">Kerangka atau struktur dasar dari setiap halaman web. Ibarat tulang bagi tubuh manusia.</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                    <h3 class="text-2xl font-semibold mb-3 text-blue-500">CSS</h3>
+                    <p class="text-gray-600">Digunakan untuk menata tampilan visual website, seperti warna, layout, dan font. Ibarat pakaian dan riasan.</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                    <h3 class="text-2xl font-semibold mb-3 text-yellow-500">Javascript</h3>
+                    <p class="text-gray-600">Membuat website menjadi interaktif dan dinamis. Ibarat otak yang membuat tubuh bisa bergerak dan merespons.</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-xl shadow-lg hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                    <h3 class="text-2xl font-semibold mb-3 text-cyan-500">Tailwind</h3>
+                    <p class="text-gray-600">Sebuah framework CSS yang mempercepat proses styling dengan menyediakan kelas-kelas siap pakai.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- pengenalan end -->
+
+    <!-- tata cara -->
+    <div id="tata-cara" class="py-20 min-h-screen"> 
+        <div class="mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12 pb-10">2. tata cara buat website sederhana</h2>
+            <div class="bg-white p-6 rounded-lg shadow-md my-5 max-w-screen-lg mx-auto">
+                <h3 class="text-xl font-semibold text-cyan-500">Langkah 1: perencanaan</h3>
+                <p class="mt-2 text-gray-700">Tentukan tujuan website dan konten apa saja yang akan ditampilkan. Buat sketsa kasar layout di kertas.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md my-5 max-w-screen-lg mx-auto">
+                <h3 class="text-xl font-semibold text-cyan-500">Langkah 2: Menulis HTML</h3>
+                <p class="mt-2 text-gray-700">Buat struktur konten menggunakan tag-tag HTML. Fokus pada struktur dan makna, bukan tampilan.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md my-5 max-w-screen-lg mx-auto">
+                <h3 class="text-xl font-semibold text-cyan-500">Langkah 3: Menata dengan CSS</h3>
+                <p class="mt-2 text-gray-700">Gunakan CSS (atau Tailwind) untuk memberikan warna, mengatur tata letak, dan membuat website terlihat menarik.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md my-5 max-w-screen-lg mx-auto">
+                <h3 class="text-xl font-semibold text-cyan-500">Langkah 4: Tambah interaksi (JS)</h3>
+                <p class="mt-2 text-gray-700">Jika perlu, tambahkan Javascript untuk membuat elemen-elemen interaktif, seperti tombol atau form.</p>
+            </div>
+        </div>
+    </div>
+    <!-- tata cara end -->
+
+    <!-- kesan pesan -->
+    <div id="kesan-pesan" class="py-20 bg-[#E6D8C3] min-h-screen px-6">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold text-center mb-12 pb-10">3. Kesan dan Pesan</h2>
+            <div class="max-w-4xl mx-auto bg-gray-50 p-10 rounded-xl shadow-lg border-[#5D866C]">
+                <p class="text-2xl italic text-gray-700">
+                    "Belajar pemrograman web adalah sebuah petualangan yang menantang namun
+                    sangat memuaskan. Awalnya terasa sulit, tetapi ketika melihat baris kode 
+                    berubah menjadi sebuah website yang fungsional, semua rasa lelah terbayarkan. 
+                    Kuncinya adalah konsisten, jangan takut mencoba, dan jangan pernah berhenti belajar."
+                </p>
+                <p class="pt-5">&copy; 2025 Muhammad Farhan Prasetyo</p>
+            </div>
+        </div>
+    </div>
+    <!-- kesan pesan end -->
+
+    <!-- footer -->
+    <footer class="bg-[#5D866C] text-white text-center p-4">
+        <p>&copy; 2025 My Journey. All rights reserved.</p>
+    <!-- footer end -->
+
+    <!-- navbar responsive -->
+    <script src="nav.js"></script>
+    <!-- navbar responsive end -->
+</body>
+</html>
